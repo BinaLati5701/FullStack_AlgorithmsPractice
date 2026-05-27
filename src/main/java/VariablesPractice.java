@@ -3,7 +3,7 @@ public class VariablesPractice {
 
         String flower = "rose";
 
-        System.out.println(flower);
+        System.out.println("\n" + flower);
     }
 
     public static void intVariable() {
