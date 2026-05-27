@@ -44,9 +44,5 @@ public class LoopsPractice {
     next we know i is now equals 3 (i=3)-> 3+1 = 4  i = 4 -->  last fifth print 4
     loop ends because we said in the code do not iterate more than 5 times
     */
-    public  static  void main(String[]args){
-        LoopsPractice.printEquals();
-        LoopsPractice.printNumbers();
-        LoopsPractice.printNumbersUpToFive();
-    }
+
 }
